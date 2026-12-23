@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Bloquilandia</title>
+<meta name="claude:search" content="Bloquilandia es un juego 3D de bloques en español, al estilo de los mundos de cubos, para niños a partir de 6 años. Se explora, se rompen y se colocan bloques, y se superan pruebas de mates, lengua, ciencias, inglés y programación, según el curso de Primaria. Cada prueba da materiales para construir. Se programa con fichas a un robot llamado Tico. Tiene perfiles y un mundo libre para construir.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1c7fd1">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-modo="inicio">
+<canvas id="mundo"></canvas>
+<div id="hondo"></div>
+<div id="hud">
+  <ul id="retos"></ul>
+  <div id="arriba"></div>
+  <div id="mira"></div>
+  <p id="mensaje" role="status" hidden></p>
+  <div id="porque" role="status" hidden></div>
+  <button type="button" id="accion" class="btn" hidden></button>
+  <div id="palo" aria-label="Mover"><i></i></div>
+  <button type="button" id="saltar" aria-label="Saltar"></button>
+  <button type="button" id="bajar" aria-label="Bajar"></button>
+  <div id="abajo"><div id="barra"></div><button type="button" id="mochila" aria-label="Más bloques" hidden></button></div>
+</div>
+<section id="panel" hidden></section>
+<main id="pantalla"></main>
+<div id="ventana" hidden></div>
+<script src="juego.js"></script>
+</body>
+</html>
